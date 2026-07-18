@@ -1,0 +1,8 @@
+node_modules/
+.build/
+.swiftpm/
+*.log
+*.tgz
+.DS_Store
+.tsbuildinfo
+scratch.md

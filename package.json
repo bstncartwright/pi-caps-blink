@@ -1,0 +1,45 @@
+{
+	"name": "pi-caps-blink",
+	"version": "0.1.0",
+	"description": "Blink the MacBook Caps Lock LED while any Pi agent is actively running.",
+	"type": "module",
+	"license": "MIT",
+	"author": "Boston Cartwright",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi",
+		"macos",
+		"caps-lock"
+	],
+	"files": [
+		"daemon",
+		"extensions",
+		"src"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"pi": {
+		"extensions": [
+			"./extensions/index.ts"
+		]
+	},
+	"scripts": {
+		"typecheck": "tsc --noEmit && xcrun swiftc -typecheck daemon/CapsBlinkDaemon.swift",
+		"test": "node --test --experimental-strip-types test/*.test.ts",
+		"check": "npm run typecheck && npm test"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-coding-agent": "^0.80.10",
+		"@types/node": "^24.10.0",
+		"typescript": "^5.9.3"
+	},
+	"engines": {
+		"node": ">=22.19"
+	},
+	"os": ["darwin"]
+}
