@@ -5,6 +5,14 @@
 	"type": "module",
 	"license": "MIT",
 	"author": "Boston Cartwright",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bstncartwright/pi-caps-blink.git"
+	},
+	"bugs": {
+		"url": "https://github.com/bstncartwright/pi-caps-blink/issues"
+	},
+	"homepage": "https://github.com/bstncartwright/pi-caps-blink#readme",
 	"keywords": [
 		"pi-package",
 		"pi-extension",
@@ -28,7 +36,8 @@
 	"scripts": {
 		"typecheck": "tsc --noEmit && xcrun swiftc -typecheck daemon/CapsBlinkDaemon.swift",
 		"test": "node --test --experimental-strip-types test/*.test.ts",
-		"check": "npm run typecheck && npm test"
+		"check": "npm run typecheck && npm test",
+		"prepublishOnly": "npm run check"
 	},
 	"peerDependencies": {
 		"@earendil-works/pi-coding-agent": "*"

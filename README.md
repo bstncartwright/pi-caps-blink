@@ -14,7 +14,13 @@ loads on unsupported platforms, disable the extension with a warning.
 
 ## Install
 
-Local (recommended while developing or before publish):
+From npm:
+
+```bash
+pi install npm:pi-caps-blink
+```
+
+From a local checkout while developing:
 
 ```bash
 pi install /absolute/path/to/pi-caps-blink
@@ -23,12 +29,6 @@ pi install ./relative/path/to/pi-caps-blink
 ```
 
 Use `-l` for a project-local install. To try one run without persisting settings: `pi -e ./path/to/pi-caps-blink`.
-
-When published to npm (not assumed available yet):
-
-```bash
-pi install npm:pi-caps-blink
-```
 
 ## Busy semantics
 
